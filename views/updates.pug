@@ -1,0 +1,19 @@
+doctype html
+html
+  head
+    title= title
+  body
+    h1 Add a New Plant
+    a(href="/") Return to the homepage
+
+    form(action="/update-cobj" method="POST")
+      label Name
+      input(type="text" name="name" required)
+
+      label Species
+      input(type="text" name="species" required)
+
+      label Water Schedule
+      input(type="text" name="water_schedule" required)
+
+      button(type="submit") Create Record
